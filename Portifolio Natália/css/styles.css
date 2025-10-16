@@ -1,0 +1,89 @@
+/*quando usar class tem que chamar pelo "."*/
+body{
+    text-align: center;
+    background-color: rgba(38, 38, 117, 0.678);
+
+}
+a{
+    text-decoration: none;
+}
+
+h2{
+    font-family: "Gravitas One";
+    color: rgb(226, 218, 235);
+    font-size: 60px;
+
+}
+.subtitulo {
+    color: pink;
+    font-size: 25px;
+    text-align: left;
+}
+h3{
+color: rgb(7, 7, 83);
+font-family: "Chelsea Market";
+font-size: 24px;
+margin-bottom: 8px;
+}
+h6{ 
+color: rgb(128, 30, 13);
+font-family: "Chelsea Market";
+font-size: 16px;
+margin-top: 12px;
+}
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card1{
+border: 6px solid rgb(20, 171, 241);
+background-color: rgba(211, 233, 243, 0.788);
+margin-right: 24px;
+
+}
+.card2{
+border: 6px solid rgb(221, 131, 12);
+background-color: rgb(243, 220, 191);
+    
+}
+.card1,
+.card2{
+    width: 300px;
+    padding: 48px;
+    border-radius: 200px;
+    text-align: center;
+}
+.natalia{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+    border-radius: 100%;
+    
+}
+.cabeca{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+    margin-top: 24px;
+    
+}
+.inicio{
+    margin-right: 72px;
+    width: 50%;
+}
+.inicio h2 {
+    text-align: left;
+}
+.linkedin,
+.github,
+.email{
+    width: 32px;
+    height: 32px;
+    border: 2px solid white;
+    border-radius: 50%;
+    margin-top: 200px;
+}
+
